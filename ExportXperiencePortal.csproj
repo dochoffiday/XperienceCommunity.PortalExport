@@ -10,12 +10,12 @@
     <!-- NuGet tool -->
     <PackAsTool>true</PackAsTool>
     <ToolCommandName>export-xperience-portal</ToolCommandName>
-    <PackageId>Xperience.PortalExport</PackageId>
+    <PackageId>XperienceCommunity.PortalExport</PackageId>
     <Version>1.1.0</Version>
     <Authors>AJ Hoffer</Authors>
     <Description>CLI tool that scrapes the Kentico Xperience Portal and exports outages, alerts, exceptions, and event log entries to JSON.</Description>
-    <PackageProjectUrl>https://github.com/dochoffiday/Xperience.PortalExport</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/dochoffiday/Xperience.PortalExport</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/dochoffiday/XperienceCommunity.PortalExport</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/dochoffiday/XperienceCommunity.PortalExport</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>

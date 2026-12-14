@@ -1,11 +1,11 @@
-# Xperience.PortalExport
+# XperienceCommunity.PortalExport
 
 A .NET global tool that scrapes the Kentico Xperience Portal and exports outages, alerts, exceptions, and event log entries to JSON.
 
 ## Installation
 
 ```bash
-dotnet tool install -g Xperience.PortalExport
+dotnet tool install -g XperienceCommunity.PortalExport
 ```
 
 On first run the tool will automatically download the Chromium browser it needs — no manual setup required.
@@ -112,8 +112,8 @@ Run with `--headed --verbose` to watch the browser navigate each section and see
 ## Development
 
 ```bash
-git clone https://github.com/dochoffiday/Xperience.PortalExport
-cd Xperience.PortalExport
+git clone https://github.com/dochoffiday/XperienceCommunity.PortalExport
+cd XperienceCommunity.PortalExport
 dotnet build ExportXperiencePortal.csproj
 ```
 
@@ -127,10 +127,10 @@ dotnet run --project ExportXperiencePortal.csproj -- --url https://xperience-por
 
 ```bash
 dotnet pack ExportXperiencePortal.csproj
-dotnet tool install -g --add-source ./bin/Debug Xperience.PortalExport
+dotnet tool install -g --add-source ./bin/Debug XperienceCommunity.PortalExport
 
 # To update after making changes:
-dotnet tool uninstall -g Xperience.PortalExport
+dotnet tool uninstall -g XperienceCommunity.PortalExport
 dotnet pack ExportXperiencePortal.csproj
-dotnet tool install -g --add-source ./bin/Debug Xperience.PortalExport
+dotnet tool install -g --add-source ./bin/Debug XperienceCommunity.PortalExport
 ```
